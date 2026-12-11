@@ -5,13 +5,16 @@ Implementação da linguagem `L2` em OCaml.
 ---
 
 ## Execução
-Para executar o programa, faça no terminal:
+Requer OCaml (`ocamlc`) com a biblioteca `str`, que acompanha a distribuição padrão. O `Makefile` fica em `src/`:
 
 ```sh
-[make clean];
-make;
+cd src
+make clean   # opcional
+make
 ./main
 ```
+
+O driver (`src/main.ml`) interpreta a lista de termos `testes` definida em `src/Testing.ml`. Para experimentar outro programa, acrescente um termo a essa lista e recompile. A saída de uma execução de exemplo está em `results.txt`.
 
 ---
 
